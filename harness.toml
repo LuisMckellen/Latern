@@ -1,0 +1,40 @@
+# Lantern's gate config (`python -m harness slice | final`), modelled on the hub's harness.toml. Run from the worktree:
+#   PYTHONPATH=~/hub ~/hub/.venv/bin/python -m harness slice
+name = "lantern"
+base = "main"
+languages = ["python"]
+lock = "~/.hub/heavy.lock"          # one heavy run at a time on this PC
+state = ".harness"                  # history, stamps, last results (git-ignored)
+logs = ".gate"                      # slice-<time>.log, final-<time>.log
+flaky_file = "tests/flaky.md"
+
+[impact]
+run_all = ["requirements*.txt", "pytest.ini", "tests/conftest.py", "harness.toml"]
+
+[[impact.map]]
+src = "lantern/{area}/**"
+tests = ["tests/integration/{area}"]
+[[impact.map]]
+src = "lantern/{area}.py"
+tests = ["tests/integration/{area}"]
+
+[[slow]]
+prefix = "tests/unit"
+seconds = 1.0
+
+[python]
+sources = ["lantern"]
+tests = "tests"
+fast = "not integration and not edge and not slow"
+ruff_select = ["F", "E9"]
+fuzz_profile = "dev"
+
+[tiers]
+# [critical] floor for Lantern: the fetch gateway (every file under lantern/mowe/ that holds logic is added here as it is made).
+critical = ["lantern/mowe/gateway.py", "lantern/mowe/address.py", "lantern/mowe/credentials.py", "lantern/mowe/robots.py", "lantern/mowe/urlcheck.py", "lantern/mowe/net.py",
+            "lantern/tokens.py", "lantern/reactions.py", "lantern/push.py"]
+
+[journeys]
+dir = "../CLAUDE/projects/lantern/journeys"   # <build>.yaml in here runs in `harness final` (relative to the main checkout)
+[journeys.stacks.lantern]
+start = "PYTHONPATH=.:tests exec {root}/.venv/bin/python -m kit.serve_lantern"   # runs in the repo root; the worktree's own venv (the hub's has no publicsuffixlist)

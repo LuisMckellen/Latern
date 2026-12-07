@@ -1,0 +1,9 @@
+# Frontier labs, second in the cap order (Anthropic's recipes come first and are not shipped yet).
+# Read live 6 Dec: the server gzips the feed whatever the request says; the transport decodes gzip under the size cap.
+name: deepmind
+source: { type: rss, url: "https://deepmind.google/blog/rss.xml" }
+every: 6h
+when: changed
+priority: 9
+judge: null
+allow: [deepmind.google]

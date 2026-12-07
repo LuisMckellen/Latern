@@ -1,0 +1,8 @@
+# AI-security news from one tag feed of a security blog. The url is not checked live; the list of sources is the owner's to extend.
+name: ai-security-news
+source: { type: rss, url: "https://simonwillison.net/tags/prompt-injection.atom" }
+every: 6h
+when: changed
+priority: 5
+judge: null
+allow: [simonwillison.net]

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom"><title>Fixture security tag</title><id>https://simonwillison.net/tags/prompt-injection/</id><updated>2031-01-01T00:00:00Z</updated>
+<entry><id>https://simonwillison.net/2031/Jan/1/old-one/</id><title>An older note on prompt injection</title><updated>2031-01-01T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://simonwillison.net/2031/Jan/1/old-one/"/><summary>Background.</summary></entry>
+</feed>

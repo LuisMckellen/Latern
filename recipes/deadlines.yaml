@@ -1,0 +1,18 @@
+# Paper and conference deadlines you write down yourself; no network. An alert comes once per deadline when it is 30 days or less away
+# (and not yet past), counted on your local calendar; a moved date is a new deadline and alerts again. Fourth in the cap order.
+# EDIT ME: the dates below are placeholders in 2099 and never alert. I could not check any real date here, so set each one from the
+# call for papers (quote it: "YYYY-MM-DD"), and add a `url:` if you want a link in the alert.
+name: deadlines
+source:
+  type: deadlines
+  items:
+    - { name: "NeurIPS", date: "2099-12-31" }
+    - { name: "ICLR", date: "2099-12-31" }
+    - { name: "ICML", date: "2099-12-31" }
+    - { name: "USENIX Security", date: "2099-12-31" }
+    - { name: "IEEE S&P", date: "2099-12-31" }
+    - { name: "CCS", date: "2099-12-31" }
+every: 6h
+when: "days_until(value) > -1 and days_until(value) < 31"
+priority: 4
+judge: null

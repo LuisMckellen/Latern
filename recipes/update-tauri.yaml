@@ -1,0 +1,8 @@
+# Update watch: releases of the repo, read through GitHub's API (github.com refuses `.atom` feeds to crawlers in its robots.txt; api.github.com has none). Checked live 6 Dec.
+name: update-tauri
+source: { type: github_releases, repo: "tauri-apps/tauri" }
+every: 1d
+when: changed
+priority: 2
+judge: null
+allow: [api.github.com]

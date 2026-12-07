@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom"><title>arXiv Query</title><id>http://arxiv.org/api/query</id><updated>2031-01-01T00:00:00Z</updated>
+<entry><id>http://arxiv.org/abs/2611.00100v1</id><updated>2031-01-01T00:00:00Z</updated><published>2031-01-01T00:00:00Z</published>
+<title>Weak Supervision for Tabular Data</title><summary>We study weak supervision when labels are scarce.</summary>
+<link href="http://arxiv.org/abs/2611.00100v1" rel="alternate" type="text/html"/></entry>
+<entry><id>http://arxiv.org/abs/2611.00101v1</id><updated>2031-01-01T00:00:00Z</updated><published>2031-01-01T00:00:00Z</published>
+<title>Faster Matrix Factorisation</title><summary>A note on speed.</summary>
+<link href="http://arxiv.org/abs/2611.00101v1" rel="alternate" type="text/html"/></entry>
+</feed>

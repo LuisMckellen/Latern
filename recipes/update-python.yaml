@@ -1,0 +1,8 @@
+# Update watch: Python. CPython publishes tags, not GitHub releases, so this reads the tags list of the API (github.com refuses `.atom` feeds in its robots.txt). Checked live 6 Dec.
+name: update-python
+source: { type: github_tags, repo: "python/cpython" }
+every: 1d
+when: changed
+priority: 2
+judge: null
+allow: [api.github.com]

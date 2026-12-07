@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"><channel><title>Lab blog</title><link>https://blog.example.org/</link>
+<item><title>A third post about causal inference</title><link>https://blog.example.org/causal</link><guid>post-3</guid><description>New.</description><pubDate>Tue, 02 Jan 2031 10:00:00 GMT</pubDate></item>
+<item><title>Label models without labels (edited)</title><link>https://blog.example.org/label-models</link><guid>https://blog.example.org/label-models</guid><description>Edited text.</description><pubDate>Tue, 02 Jan 2031 11:00:00 GMT</pubDate></item>
+<item><title>Notes on cascades</title><link>https://blog.example.org/cascades</link><guid>post-2</guid><description>Short.</description><pubDate>Sun, 31 Dec 2030 10:00:00 GMT</pubDate></item>
+</channel></rss>

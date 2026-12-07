@@ -1,0 +1,6 @@
+[
+  {"id": 102, "tag_name": "v1.2.3", "name": "Tool 1.2.3", "html_url": "https://github.com/example/tool/releases/tag/v1.2.3", "draft": false, "prerelease": false,
+   "published_at": "2031-01-01T00:00:00Z", "body": "## Fixes\n\n- the **parser** no longer stops on a blank line\n- a faster start", "assets": [{"name": "tool.tar.gz", "size": 123}]},
+  {"id": 101, "tag_name": "v1.2.2", "name": "", "html_url": "https://github.com/example/tool/releases/tag/v1.2.2", "draft": false, "prerelease": false,
+   "published_at": "2030-12-01T00:00:00Z", "body": null}
+]

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"><channel><title>Lab blog</title><link>https://blog.example.org/</link>
+<item><title>Label models without labels</title><link>https://blog.example.org/label-models</link><guid>https://blog.example.org/label-models</guid>
+<description>&lt;p&gt;We study &lt;b&gt;weak supervision&lt;/b&gt;.&lt;script&gt;alert(1)&lt;/script&gt;&lt;/p&gt;</description><pubDate>Mon, 01 Jan 2031 10:00:00 GMT</pubDate></item>
+<item><title>Notes on cascades</title><link>https://blog.example.org/cascades</link><guid>post-2</guid><description>Short.</description><pubDate>Sun, 31 Dec 2030 10:00:00 GMT</pubDate></item>
+</channel></rss>
