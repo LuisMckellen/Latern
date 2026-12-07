@@ -1,0 +1,7 @@
+-r requirements.txt
+pytest>=8
+pytest-xdist>=3
+hypothesis>=6.100
+pytest-testmon>=2.1
+coverage>=7
+mutmut>=3

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom"><title>arXiv Query</title><id>http://arxiv.org/api/query</id><updated>2031-01-02T00:00:00-05:00</updated>
+<entry><id>http://arxiv.org/abs/2401.00001v1</id><updated>2031-01-01T00:00:00Z</updated><published>2031-01-01T00:00:00Z</published>
+<title>Weak Supervision with Label Models</title><summary>We study label models for weak supervision.</summary>
+<link href="http://arxiv.org/abs/2401.00001v1" rel="alternate" type="text/html"/></entry>
+<entry><id>http://arxiv.org/abs/2401.00002v1</id><updated>2031-01-01T00:00:00Z</updated><published>2031-01-01T00:00:00Z</published>
+<title>Prompt Injection Defences</title><summary>We test defences.</summary>
+<link href="http://arxiv.org/abs/2401.00002v1" rel="alternate" type="text/html"/></entry>
+</feed>

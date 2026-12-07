@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"><channel><title>Fixture lab blog two</title><link>https://openai.com/news/</link>
+<item><title>Evaluating agents on long tasks</title><link>https://openai.com/index/long-task-evals/</link><guid>https://openai.com/index/long-task-evals/</guid>
+<description>A new set of long-horizon tasks.</description><pubDate>Tue, 02 Jan 2031 09:00:00 GMT</pubDate></item>
+<item><title>Introducing a reasoning model for code</title><link>https://openai.com/index/reasoning-code/</link><guid>https://openai.com/index/reasoning-code/</guid>
+<description>A model that checks its own code.</description><pubDate>Mon, 01 Jan 2031 09:00:00 GMT</pubDate></item>
+<item><title>Our approach to safety reviews</title><link>https://openai.com/index/safety-reviews/</link><guid>https://openai.com/index/safety-reviews/</guid>
+<description>How a release is reviewed.</description><pubDate>Sun, 31 Dec 2030 09:00:00 GMT</pubDate></item>
+</channel></rss>

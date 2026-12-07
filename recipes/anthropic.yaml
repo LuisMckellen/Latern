@@ -1,0 +1,9 @@
+# Frontier labs, first in the cap order: each new post on the newsroom page is its own alert (and the same item as its paper, if the paper is known).
+# The page address and the selector are not checked live.
+name: anthropic
+source: { type: webpage, url: "https://www.anthropic.com/news", selector: 'a[href^="/news/"]', index: true }
+every: 6h
+when: not seen_before
+priority: 10
+judge: null
+allow: [www.anthropic.com, anthropic.com]

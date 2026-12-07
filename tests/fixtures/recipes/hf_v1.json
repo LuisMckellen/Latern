@@ -1,0 +1,47 @@
+[
+ {
+  "type": "file",
+  "oid": "a",
+  "size": 1519,
+  "path": ".gitattributes"
+ },
+ {
+  "type": "file",
+  "oid": "b",
+  "size": 4210,
+  "path": "README.md"
+ },
+ {
+  "type": "file",
+  "oid": "x",
+  "size": 130,
+  "path": "Example-7B-Q4_K_M.gguf",
+  "lfs": {
+   "oid": "y",
+   "size": 4400000000,
+   "pointerSize": 130
+  }
+ },
+ {
+  "type": "file",
+  "oid": "x",
+  "size": 130,
+  "path": "Example-7B-Q8_0.gguf",
+  "lfs": {
+   "oid": "y",
+   "size": 7700000000,
+   "pointerSize": 130
+  }
+ },
+ {
+  "type": "file",
+  "oid": "x",
+  "size": 130,
+  "path": "Example-30B-Q4_K_M.gguf",
+  "lfs": {
+   "oid": "y",
+   "size": 18000000000,
+   "pointerSize": 130
+  }
+ }
+]

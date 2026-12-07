@@ -1,0 +1,8 @@
+# Frontier labs, third in the cap order. The feed url is not checked live.
+name: openai
+source: { type: rss, url: "https://openai.com/news/rss.xml" }
+every: 6h
+when: changed
+priority: 8
+judge: null
+allow: [openai.com]

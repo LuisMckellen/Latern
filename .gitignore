@@ -6,3 +6,9 @@ __pycache__/
 results/*.tmp
 node_modules/
 dist/
+.harness/
+.gate/
+.hypothesis/
+.testmondata*
+mutants/
+.ruff_cache/

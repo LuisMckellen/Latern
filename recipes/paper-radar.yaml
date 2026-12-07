@@ -1,0 +1,17 @@
+# One recipe on purpose: the papers share one seen index, so a lab post and its arXiv paper become one item.
+# `matches_topic` matches a whole phrase, so singular and plural are listed; "on device" also matches "on-device".
+# The 100 newest papers of the four categories are read per run; a busier stretch than that is missed (a known limit).
+name: paper-radar
+source:
+  type: arxiv
+  query: "cat:cs.LG OR cat:cs.CR OR cat:stat.ML OR cat:math.ST"
+  max_results: 100
+every: 6h
+when: >-
+  matches_topic("weak supervision") or matches_topic("label model") or matches_topic("label models")
+  or matches_topic("prompt injection") or matches_topic("jailbreak") or matches_topic("jailbreaks")
+  or matches_topic("poisoning") or matches_topic("cascade") or matches_topic("cascades")
+  or matches_topic("on device") or matches_topic("causal inference")
+priority: 7
+judge: null
+allow: [export.arxiv.org]

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom"><title>arXiv Query</title><id>http://arxiv.org/api/query</id><updated>2031-01-02T00:00:00Z</updated>
+<entry><id>http://arxiv.org/abs/2612.00001v1</id><updated>2031-01-02T00:00:00Z</updated><published>2031-01-02T00:00:00Z</published>
+<title>Label Models under Correlated Rules</title><summary>Rules that agree too often break the usual model.</summary>
+<link href="http://arxiv.org/abs/2612.00001v1" rel="alternate" type="text/html"/></entry>
+<entry><id>http://arxiv.org/abs/2612.00002v1</id><updated>2031-01-02T00:00:00Z</updated><published>2031-01-02T00:00:00Z</published>
+<title>Agents That Browse: A Study</title><summary>We measure prompt injection against browsing agents.</summary>
+<link href="http://arxiv.org/abs/2612.00002v1" rel="alternate" type="text/html"/></entry>
+<entry><id>http://arxiv.org/abs/2612.00003v1</id><updated>2031-01-02T00:00:00Z</updated><published>2031-01-02T00:00:00Z</published>
+<title>Sparse Attention Kernels</title><summary>Kernels for long sequences, nothing else.</summary>
+<link href="http://arxiv.org/abs/2612.00003v1" rel="alternate" type="text/html"/></entry>
+<entry><id>http://arxiv.org/abs/2612.00004v1</id><updated>2031-01-02T00:00:00Z</updated><published>2031-01-02T00:00:00Z</published>
+<title>Learning a Label Model Without Gold Labels</title><summary>One label model, fitted from votes alone.</summary>
+<link href="http://arxiv.org/abs/2612.00004v1" rel="alternate" type="text/html"/></entry>
+<entry><id>http://arxiv.org/abs/2612.00005v1</id><updated>2031-01-02T00:00:00Z</updated><published>2031-01-02T00:00:00Z</published>
+<title>Small Cascades for Phones</title><summary>On-device inference with a cheap first stage.</summary>
+<link href="http://arxiv.org/abs/2612.00005v1" rel="alternate" type="text/html"/></entry>
+<entry><id>http://arxiv.org/abs/2611.00100v1</id><updated>2031-01-01T00:00:00Z</updated><published>2031-01-01T00:00:00Z</published>
+<title>Weak Supervision for Tabular Data</title><summary>We study weak supervision when labels are scarce.</summary>
+<link href="http://arxiv.org/abs/2611.00100v1" rel="alternate" type="text/html"/></entry>
+<entry><id>http://arxiv.org/abs/2611.00101v1</id><updated>2031-01-01T00:00:00Z</updated><published>2031-01-01T00:00:00Z</published>
+<title>Faster Matrix Factorisation</title><summary>A note on speed.</summary>
+<link href="http://arxiv.org/abs/2611.00101v1" rel="alternate" type="text/html"/></entry>
+</feed>

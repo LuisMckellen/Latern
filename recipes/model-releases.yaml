@@ -1,0 +1,10 @@
+# New GGUF model files in one Hugging Face repo, tagged by what they need: "fits now" (file + headroom <= 8 GB, the RX 6600),
+# "fits later" (<= 16 GB, the 5060 Ti), "too big". Only the first two alert. Sixth in the cap order.
+# NOT CHECKED LIVE and the repo is a placeholder: set `repo` to the one you follow. Copy this file for a second repo (give it its own name).
+name: model-releases
+source: { type: huggingface, repo: "bartowski/Qwen2.5-7B-Instruct-GGUF", headroom_gb: 1, fits_now_gb: 8, fits_later_gb: 16 }
+every: 12h
+when: 'value contains ", fits "'
+priority: 6
+judge: null
+allow: [huggingface.co]
