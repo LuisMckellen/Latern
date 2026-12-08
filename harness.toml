@@ -34,6 +34,12 @@ fuzz_profile = "dev"
 critical = ["lantern/mowe/gateway.py", "lantern/mowe/address.py", "lantern/mowe/credentials.py", "lantern/mowe/robots.py", "lantern/mowe/urlcheck.py", "lantern/mowe/net.py",
             "lantern/tokens.py", "lantern/reactions.py", "lantern/push.py"]
 
+[notes]
+dir = "../CLAUDE"                             # the notes repo (relative to the main checkout): projects/<name>/builds.md, memory/auto, tools/stale-check.sh (`hub build merge-check`, `hub build drift`)
+
+[handover]
+dir = "../CLAUDE/projects/lantern/handoffs"   # relative to the main checkout (a worktree finds it through git's common dir); <build>-tests.md goes here
+
 [journeys]
 dir = "../CLAUDE/projects/lantern/journeys"   # <build>.yaml in here runs in `harness final` (relative to the main checkout)
 [journeys.stacks.lantern]
